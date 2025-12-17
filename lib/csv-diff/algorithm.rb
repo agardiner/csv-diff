@@ -37,9 +37,7 @@ class CSVDiff
             def [](key)
                 case key
                 when :action
-                    a = diff_type.to_s
-                    a[0] = a[0].upcase
-                    a
+                    diff_type.to_s.capitalize
                 when :row
                     @row
                 when :sibling_position
